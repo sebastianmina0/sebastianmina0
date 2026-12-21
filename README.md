@@ -23,7 +23,7 @@ languages such as Python and Java, and knowledge in automation tools such as Sel
 ## 🚀 My Projects
 
 * **[Automation Exercise](https://github.com/sebastianmina0/Automation-Excercise):** End-to-end test automation framework built with Selenium and Java.
-
+* **[Playwright-JS-TS-Automation-Testing-from-Scratch-Framework](https://github.com/sebastianmina0/Playwright-JS-TS-Automation-Testing-from-Scratch-Framework):** Practice repository containing hands-on exercises, test suites, and automation examples developed while completing the Udemy course Playwright JS/TS Automation Testing from Scratch & Framework.
 ---
 
 ## 📬 Connect With Me
