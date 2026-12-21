@@ -22,7 +22,7 @@ languages such as Python and Java, and knowledge in automation tools such as Sel
 
 ## 🚀 My Projects
 
-* **[Automation Excercise](https://github.com/sebastianmina0/Automation-Excercise):** End-to-end test automation framework built with Selenium and Java.
+* **[Automation Exercise](https://github.com/sebastianmina0/Automation-Excercise):** End-to-end test automation framework built with Selenium and Java.
 
 ---
 
