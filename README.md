@@ -5,17 +5,17 @@ University, with for 4 years of experience as a Software Quality Assurance (QA) 
 experience across the entire testing life cycle, mostly working in Functional Testing, specialist in strategic test
 case design and executing strategies within Agile environments with the capability to collaborate closely with
 development teams to accelerate delivery and elevate quality standards. I have knowledge in programming
-languages such as Python and Java, and knowledge in automation tools such as Selenium and UiPath.
+languages such as Python, Java, JavaScript, TypeScript and knowledge in automation tools such as Selenium, UiPath and Playwright.
 
 ---
 
 ## 🛠️ Tech Stack & Tools
 
-* **Automation and Testing:** Selenium, UiPath (RPA), Gherkin, Gatling
-* **Languages:** Python, Java
+* **Automation and Testing:** Selenium, UiPath (RPA), Gherkin, Gatling, Playwright, Selenium
+* **Languages:** Python, Java, JavaScript, TypeScript
 * **APIs & Services:** Postman
 * **Databases & DevOps:** SQL
-* **Management & CI/CD:** Jira, Confluence, ServiceNow
+* **Management & CI/CD:** Jira, Confluence, ServiceNow, Jenkins, Azure DevOps
 * **Methodologies:** Agile, Scrum, ISTQB Standards
 
 ---
