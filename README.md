@@ -11,7 +11,7 @@ languages such as Python, Java, JavaScript, TypeScript and knowledge in automati
 
 ## 🛠️ Tech Stack & Tools
 
-* **Automation and Testing:** Selenium, UiPath (RPA), Gherkin, Gatling, Playwright, Selenium
+* **Automation and Testing:** Selenium, UiPath (RPA), Gherkin, Gatling, Playwright
 * **Languages:** Python, Java, JavaScript, TypeScript
 * **APIs & Services:** Postman
 * **Databases & DevOps:** SQL
