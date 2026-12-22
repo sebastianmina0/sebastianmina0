@@ -14,8 +14,8 @@ languages such as Python, Java, JavaScript, TypeScript and knowledge in automati
 * **Automation and Testing:** Selenium, UiPath (RPA), Gherkin, Gatling, Playwright
 * **Languages:** Python, Java, JavaScript, TypeScript
 * **APIs & Services:** Postman
-* **Databases & DevOps:** SQL
-* **Management & CI/CD:** Jira, Confluence, ServiceNow, Jenkins, Azure DevOps
+* **Databases & DevOps:** SQL, Azure DevOps
+* **Management & CI/CD:** Jira, Confluence, ServiceNow, Jenkins
 * **Methodologies:** Agile, Scrum, ISTQB Standards
 
 ---
